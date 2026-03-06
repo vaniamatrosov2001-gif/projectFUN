@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>projectFUN</title>
+  <style>
+    :root {
+      --bg: #f7f1e1;
+      --panel: #fffdf7;
+      --text: #1f2a37;
+      --accent: #0f766e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 20%, #f9d976 0%, transparent 35%),
+        radial-gradient(circle at 85% 75%, #f39f86 0%, transparent 30%),
+        var(--bg);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    main {
+      width: min(720px, 100%);
+      background: var(--panel);
+      border: 2px solid #eadfca;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(31, 42, 55, 0.12);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      letter-spacing: 0.02em;
+    }
+
+    p {
+      margin: 0;
+      line-height: 1.55;
+      font-size: 1.05rem;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #d1fae5;
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px dashed currentColor;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>projectFUN</h1>
+    <p>Сайт работает через GitHub Pages.<br />
+      Дальше можно добавить любые разделы, стили и скрипты.</p>
+    <div class="tag">Deploy ready</div>
+  </main>
+</body>
+</html>
